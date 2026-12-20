@@ -8,7 +8,7 @@ stages{
 stage('Checkout'){
     steps{
             slackSend(
-            channel:'C0CU8FFDPE2',
+            channel:'C0CV5TH4KDW',
             color:'#439FE0',
             message:"*Started*:'${env.JOB_NAME}`[#${env.BUILD_NUMBER}] has started\n<${BUILD_URL}|view build>"
             )
@@ -42,14 +42,14 @@ stage('Checkout'){
                     post{
                         success{
                             slackSend(
-                            channel:'C0CU8FFDPE2',
+                            channel:'C0CV5TH4KDW',
                             color:'good',
                             message:"*SUCCESS*:'${env.JOB_NAME}`[#${env.BUILD_NUMBER}] success\n<${BUILD_URL}|View Build>"
                             )
                             }
                             failure{
                             slackSend(
-                            channel:'C0CU8FFDPE2',
+                            channel:'C0CV5TH4KDW',
                             color:'danger',
                             message:"*FAILED*:'${env.JOB_NAME}`[#${env.BUILD_NUMBER}] failure \n<${BUILD_URL}console|View Console Logs>"
                             )
